@@ -1,0 +1,31 @@
+{
+  "node": "node-fatigue-surrogate",
+  "layer": "L2",
+  "domain": "材料/结构工程",
+  "date": "2026-12-03",
+  "claimed_class": "Metric",
+  "free_dials": 2,
+  "observations": 8,
+  "interlock": true,
+  "must_fail_sentence": "在8个未参与拟合的新载荷谱上，surrogate误差<基线S-N曲线1.5x且优于常数基线。",
+  "evidence_level": "machine_checked",
+  "six_pack": [
+    "README",
+    "verify",
+    "test",
+    "results",
+    "RUN_LOG"
+  ],
+  "harness_selftest": "CLEARED(healthy)/OVERFIT(probe) — 已复算",
+  "synthetic": true,
+  "verdict": "Indicator",
+  "reasons": [
+    "方法达标；缺真实数据与外部收讫，不得跳 externally_validated（命题四）"
+  ],
+  "promotion_path": [
+    "放真实 train/test S-N",
+    "held-out 显著优于基线",
+    "独立第三方复核/收讫"
+  ],
+  "target_registry": "evidence-schema/registry/incompleteness-breakpoints.json"
+}
