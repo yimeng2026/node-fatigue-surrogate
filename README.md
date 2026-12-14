@@ -1,5 +1,11 @@
 # node-fatigue-surrogate — L2 金标准节点 #1
 
+
+> [!IMPORTANT]
+> **🔒 本仓已归档（只读）** · `Python` · 最后推送 2026-12-03 · 8 次提交 · **SID 金标准节点**
+> 内容保留作历史追溯；最新有效版本见 [garden-registry](https://github.com/yimeng2026/garden-registry)。
+> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+
 > 状态：**方法已可运行、自测通过；缺真实 S‑N 数据 → 未达"材料级达标"，按 SID 记 `Indicator/Suspended`**。
 > 本仓是 SID v2 生态第一个工程域 L2 节点，用作其它节点的复制形状。许可 MIT。
 
